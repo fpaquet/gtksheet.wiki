@@ -1,7 +1,5 @@
 Welcome to the gtksheet wiki!
 
-# Introduction
+[[Introduction and overview|Introduction]] 
 
-[[Overview|Introduction]] 
-
-# Developer notes
+[[Developer notes]]
