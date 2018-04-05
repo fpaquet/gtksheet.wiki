@@ -9,12 +9,15 @@ Be sure to read GtkSheet Version Numbering before going on.
 ## Update Version-Number
 Files to update:
 
-### ChangeLog
+1. ChangeLog
+
+```
 2013-03-23 Fredy Paquet
 * updated gtkextra-3 version to 3.1.0, Libtool Revision 7.0.0
 * published gtkextra-3 version 3.1.0
+```
 
-### configure.ac
+2. configure.ac
 ```
 AC_INIT(gtkextra,3.1.0)
 ...
@@ -41,8 +44,11 @@ pkg-config --modversion gtkextra-3.0
 ### Check-in, tag and push
 ```bash
 git gui
+```
+
 Add a TAG and push it to the repo
 
+```bash
 git tag V3.1.0
 git push --tags
 ```
