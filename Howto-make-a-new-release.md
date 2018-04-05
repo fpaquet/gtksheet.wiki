@@ -1,7 +1,7 @@
 This guideline describes how to create and publish a new GtkExtra release.
 
 ## Version Numbering
-Be sure to read GtkSheet Version Numbering before going on.
+Be sure to read [[GtkSheet Version Numbering]] before going on.
 
 ## Update your local repo
 `git pull`
