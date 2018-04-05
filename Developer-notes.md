@@ -1,3 +1,5 @@
 [[Howto make a new release]]
 
-[[GtkSheet-Version-Numbering]]
+[[GtkSheet Version Numbering]]
+
+[[Howto update public docs]]
