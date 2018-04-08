@@ -1,9 +1,9 @@
-This guideline describes how to create and publish a new GtkExtra release.
+This guideline describes how to create and publish a new GtkSheet release.
 
 ## Version Numbering
 Be sure to read [[GtkSheet Version Numbering]] before going on.
 
-## Update your local repo
+## Update local repo
 `git pull`
 
 ## Update Version-Number
@@ -12,20 +12,20 @@ Files to update:
 1. ChangeLog
 
 ```
-2013-03-23 Fredy Paquet
-* updated gtkextra-3 version to 3.1.0, Libtool Revision 7.0.0
-* published gtkextra-3 version 3.1.0
+2018-04-06 Fredy Paquet
+* updated gtksheet-3 version to 3.5.0, Libtool Revision 10.0.0
+* published gtksheet-3 version 3.5.0
 ```
 
 2. configure.ac
 ```
-AC_INIT(gtkextra,3.1.0)
+AC_INIT(gtksheet,3.5.0)
 ...
-GTK_EXTRA_MAJOR_VERSION=3
-GTK_EXTRA_MINOR_VERSION=1
-GTK_EXTRA_MICRO_VERSION=0
+GTK_SHEET_MAJOR_VERSION=3
+GTK_SHEET_MINOR_VERSION=5
+GTK_SHEET_MICRO_VERSION=0
 ...
-LT_CURRENT=7
+LT_CURRENT=10
 LT_REVISION=0
 LT_AGE=0
 ```
@@ -33,51 +33,37 @@ LT_AGE=0
 ### Re-generate files
 ```bash
 make distclean
-autoreconf -f
-./configure ...
+autoreconf -f -i
+./configure --enable-debug --enable-glade --enable-introspection --enable-gtk-doc --prefix=$OPTCASY_GTK
+
 make -j
 make -j install
 
-pkg-config --modversion gtkextra-3.0
+pkg-config --modversion gtksheet-3.0
+3.5.0
 ```
 
-### Check-in, tag and push
+### Check-in, push and tag and push
+Push your changes and add tag.
+
 ```bash
 git gui
-```
+# commit and push
 
-Add a TAG and push it to the repo
-
-```bash
-git tag V3.1.0
+git tag V3.5.0
 git push --tags
 ```
 
-## Create and Upload Release-Files
+## Create GitHub Release
 
-```bash
-make distclean
+Navigate to the GitHub release page (https://github.com/fpaquet/gtksheet/releases)
+Switch to the tags tab, find the tag V3.5.1 in the correct branch.
+Klick on "Add release notes"
 
-./configure --enable-introspection --enable-debug --enable-glade --enable-gtk-doc --prefix=$OPTCASY_GTK
-
-make -j
-make -j install
-
-make dist-gzip
-ls *.tar.gz
-```
-
-* Upload the file via GitHub project admin page.
-* Mark release-file as default for all operating systems
-
-## Create and publish a News-Article
-
-* Login via Web-Frontend, go to admin page -> Content/Article Manager -> Choose Category 'News'
-* Duplicate latest Release-Note
+* Copy text of latest Release-Note
 * Update Release-Note using the ChangeLog
-* Save and publish the article
+* Save and publish the release
 
 ## Update public documentation
-* To be done whenever GtkExtra Minor-version was changed.
-* The procedure is documented here: Howto update public docs
-
+* To be done whenever GtkSheet Minor-version was changed.
+* The procedure is documented here: [[Howto update public docs]]
