@@ -15,7 +15,6 @@ Files to update:
 2018-04-28 Fredy Paquet
 * updated gtksheet-4 version to 4.1.2, Libtool Revision 1.2.0
 * published gtksheet-4 version 4.1.2
-
 ```
 
 2. configure.ac
