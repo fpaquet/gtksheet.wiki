@@ -13,21 +13,29 @@ Files to update:
 
 ```
 2018-04-28 Fredy Paquet
-* updated gtksheet-4 version to 4.1.2, Libtool Revision 1.2.0
-* published gtksheet-4 version 4.1.2
+* updated gtksheet-4 version to 4.3.1, Libtool Revision 4.1.3
+* published gtksheet-4 version 4.3.1
 ```
 
 2. configure.ac
 ```
-AC_INIT(gtksheet,4.1.2)
+AC_INIT(gtksheet,4.3.1)
 ...
 GTK_SHEET_MAJOR_VERSION=4
-GTK_SHEET_MINOR_VERSION=1
-GTK_SHEET_MICRO_VERSION=2
+GTK_SHEET_MINOR_VERSION=3
+GTK_SHEET_MICRO_VERSION=1
 ...
-LT_CURRENT=1
-LT_REVISION=2
-LT_AGE=0
+LT_CURRENT=4
+LT_REVISION=1
+LT_AGE=3
+```
+2. meson.build
+```
+project('GtkSheet', 'c', version: '4.3.1')
+...
+lt_current = '1'
+lt_revision = '1'
+lt_age = '3'
 ```
 
 ### Re-generate files
