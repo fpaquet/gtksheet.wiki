@@ -49,7 +49,7 @@ make -j
 make -j install
 
 pkg-config --modversion gtksheet-4.0
-4.1.2
+4.3.1
 ```
 
 ### Check-in, push and tag and push
@@ -59,14 +59,14 @@ Push your changes and add tag.
 git gui
 # commit and push
 
-git tag V4.1.2
+git tag V4.3.1
 git push --tags
 ```
 
 ## Create GitHub Release
 
 Navigate to the GitHub release page (https://github.com/fpaquet/gtksheet/releases)
-Switch to the tags tab, find the tag V4.1.2 in the correct branch.
+Switch to the tags tab, find the tag V4.3.1 in the correct branch.
 Klick on "Add release notes"
 
 * Copy text of latest Release-Note
